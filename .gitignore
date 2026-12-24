@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# React and Node.js
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Java and Spring Boot
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local Spring Boot configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
